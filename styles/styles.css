@@ -1,0 +1,84 @@
+.Container {
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  margin-top: 100px;
+  grid-template-columns: repeat(6, 100px);
+  grid-template-rows: repeat(6, 100px);
+  gap: 5px;
+  text-align: center;
+  grid-template-areas:
+    "um dois dois tres . "
+    "quatro quatro cinco tres . "
+    "seis seis sete oito oito"
+    "seis seis nove dez dez"
+    "onze . nove . .";
+}
+.um:hover,
+.dois:hover,
+.tres:hover,
+.quatro:hover,
+.cinco:hover,
+.seis:hover,
+.sete:hover,
+.oito:hover,
+.nove:hover,
+.dez:hover,
+.onze:hover {
+  background-color: deeppink;
+  transform: rotate(720deg);
+  box-shadow: 0 0 15px deeppink, 0 0 25px deeppink;
+  transition: 1s ease-in-out;
+}
+
+div {
+  align-content: center;
+  border-radius: 20px;
+}
+body {
+  background-color: black;
+}
+.um {
+  grid-area: um;
+  background-color: blue;
+}
+.dois {
+  grid-area: dois;
+  background-color: aquamarine;
+}
+.tres {
+  grid-area: tres;
+  background-color: #fbec25;
+}
+.quatro {
+  grid-area: quatro;
+  background-color: #8961d0;
+}
+.cinco {
+  grid-area: cinco;
+  background-color: aqua;
+}
+.seis {
+  grid-area: seis;
+  background-color: #66fcf2;
+}
+.sete {
+  grid-area: sete;
+  background-color: darkorchid;
+}
+.oito {
+  grid-area: oito;
+  background-color: #012487;
+}
+.nove {
+  grid-area: nove;
+  background-color: #c3073f;
+}
+.dez {
+  grid-area: dez;
+  background-color: #2c7a78;
+}
+.onze {
+  grid-area: onze;
+  background-color: darkmagenta;
+}

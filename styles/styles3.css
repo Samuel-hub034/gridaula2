@@ -1,0 +1,49 @@
+.container {
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px 100px;
+  grid-template-rows: 100px 100px 100px 100px 100px 100px;
+  gap: 5px 5px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "header header header header header"
+    "sidebar sidebar title title title"
+    "sidebar sidebar article1 article2 article3"
+    "sidebar sidebar article1 article2 article3"
+    "footer footer footer footer footer"
+    "footer footer footer footer footer";
+}
+
+.header {
+  grid-area: header;
+  background-color: aqua;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: chartreuse;
+}
+
+.title {
+  grid-area: title;
+  background-color: darkblue;
+}
+
+.article1 {
+  grid-area: article1;
+  background-color: darkviolet;
+}
+
+.article3 {
+  grid-area: article3;
+  background-color: deeppink;
+}
+
+.article2 {
+  grid-area: article2;
+  background-color: crimson;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: gold;
+}
